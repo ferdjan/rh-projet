@@ -1,0 +1,17 @@
+[project]
+name = "sap-user-mgmt"
+version = "0.1.0"
+description = "Desktop user management inspired by SAP (PySide6 + PostgreSQL)"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.6.0",
+    "psycopg[binary]>=3.1.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["sap_usermgmt*"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"

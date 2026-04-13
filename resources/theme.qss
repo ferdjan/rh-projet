@@ -1,0 +1,108 @@
+/* Fiori-inspired light theme */
+QMainWindow, QWidget {
+    background-color: #f7f7f7;
+    font-family: "Segoe UI", "SAP Fiori", sans-serif;
+    font-size: 13px;
+    color: #32363a;
+}
+
+QToolBar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #d9d9d9;
+    padding: 6px;
+    spacing: 8px;
+}
+
+QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #89919a;
+    border-radius: 4px;
+    padding: 6px 8px;
+    min-height: 28px;
+}
+
+QLineEdit:focus {
+    border-color: #0854a0;
+}
+
+QPushButton {
+    background-color: #0854a0;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 14px;
+    min-height: 32px;
+}
+
+QPushButton:hover {
+    background-color: #0a6ed1;
+}
+
+QPushButton:pressed {
+    background-color: #063a72;
+}
+
+QPushButton#TileButton {
+    background-color: #ffffff;
+    color: #32363a;
+    border: 1px solid #d9d9d9;
+    text-align: center;
+    font-weight: 600;
+}
+
+QPushButton#TileButton:hover {
+    background-color: #e5f0fa;
+    border-color: #0854a0;
+}
+
+QLabel#LaunchpadTitle {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #32363a;
+}
+
+QTabWidget::pane {
+    border: 1px solid #d9d9d9;
+    background: #ffffff;
+    top: -1px;
+}
+
+QTabBar::tab {
+    background: #eaecee;
+    border: 1px solid #d9d9d9;
+    padding: 8px 16px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background: #ffffff;
+    border-bottom-color: #ffffff;
+}
+
+QGroupBox {
+    font-weight: 600;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    margin-top: 12px;
+    padding: 12px;
+    background: #ffffff;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 6px;
+}
+
+QComboBox, QDateEdit, QDoubleSpinBox {
+    background-color: #ffffff;
+    border: 1px solid #89919a;
+    border-radius: 4px;
+    padding: 4px 8px;
+    min-height: 28px;
+}
+
+QScrollArea {
+    background: transparent;
+}
